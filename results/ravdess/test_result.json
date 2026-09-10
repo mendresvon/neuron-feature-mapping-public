@@ -1,0 +1,28 @@
+{
+  "artifact_kind": "arm_b_confirmatory_test_result",
+  "protocol": "docs/protocols/2026-08-27-ravdess-arm-b-loudness-mapping.md",
+  "feature": "loudness_sma3_amean",
+  "feature_bucket": "Loudness",
+  "target_emotion": "ang",
+  "target_emotion_index": 0,
+  "neurons": [
+    15,
+    20,
+    23,
+    9,
+    49
+  ],
+  "development_r2": 0.4,
+  "development_selectivity": 0.072926,
+  "test_r2": 0.41508454267378725,
+  "test_behavioral_selectivity": 0.07252057477967246,
+  "test_anger_mean_delta_p_true": 0.06736300728888248,
+  "control_count": 2000,
+  "control_seed": 2026082701,
+  "control_test_r2_mean": 0.38533542088038303,
+  "control_test_r2_max": 0.5297429163784566,
+  "control_tail_p": 0.37881059470264866,
+  "verdict": "mapping_not_established",
+  "test_n": 385,
+  "development_n": 1503
+}
