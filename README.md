@@ -1,6 +1,6 @@
 # Neuron-to-feature mapping: public release draft
 
-Status: prepared locally, not yet public.
+Status: public draft, not a final release.
 
 This repository is a small, history-free release of the analysis core and final artifacts
 from a prospective RAVDESS Arm B study of a historical multimodal emotion model. It is
@@ -45,5 +45,6 @@ python -m unittest discover -s tests -v
 ## Rights and citation
 
 Do not add RAVDESS recordings, checkpoint weights, or other excluded artifacts to this
-repository. Review `DATA_AND_CODE_RIGHTS.md` and `RELEASE_STATUS.md` before changing this
-draft to public. Author and citation metadata remain intentionally pending confirmation.
+repository. Review `DATA_AND_CODE_RIGHTS.md` and `RELEASE_STATUS.md` before treating this
+draft as a final release. Author and citation metadata remain intentionally pending
+confirmation.

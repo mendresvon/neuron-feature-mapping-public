@@ -1,6 +1,6 @@
 # Release status
 
-This is a local preparation checklist, not a license.
+This is a public-draft preparation checklist, not a license.
 
 - [ ] Confirm the final public repository name and owner.
 - [ ] Confirm author names, affiliations, and citation metadata.
