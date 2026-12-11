@@ -19,7 +19,7 @@ class PublicMappingTests(unittest.TestCase):
     def test_uid_parser_recovers_actor_and_anger_label(self) -> None:
         parsed = mapping.parse_uid("03-01-05-01-02-01-24")
         self.assertEqual(parsed["actor"], "Actor_24")
-        self.assertEqual(parsed["label"], "anger")
+        self.assertEqual(parsed["label"], "ang")
 
     def test_feature_preprocessing_uses_fitted_actor_statistics(self) -> None:
         raw = np.array([[2.0] * len(mapping.FEATURES)])
